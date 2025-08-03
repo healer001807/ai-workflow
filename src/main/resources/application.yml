@@ -1,0 +1,32 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: ai-workflow-engine
+
+ai:
+  workflow:
+    provider: deepseek # 可选: openai 或 deepseek
+    # OpenAI配置
+    openai:
+      api-key: 123
+      model: gpt-3.5-turbo
+      temperature: 0.7
+      timeout: 60s
+
+    # DeepSeek配置
+    deepseek:
+      base-url: https://api.deepseek.com/v1
+      api-key: sk-7ab78ac100c0496aa3a2b1528cd3142e
+      model: deepseek-chat
+      temperature: 0.7
+      timeout: 60s
+
+#ai:
+#  workflow:
+#    ollama:
+#      base-url: http://localhost:11434
+#      model: llama2
